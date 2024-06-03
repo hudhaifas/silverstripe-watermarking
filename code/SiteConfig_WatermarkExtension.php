@@ -1,6 +1,9 @@
 <?php
 
+use SilverStripe\Forms\FieldList;
 use SilverStripe\ORM\DataExtension;
+use SilverStripe\AssetAdmin\Forms\DropdownField;
+use SilverStripe\AssetAdmin\Forms\UploadField;
 
 class SiteConfig_WatermarkExtension extends DataExtension {
 	static $db = array(
@@ -12,7 +15,7 @@ class SiteConfig_WatermarkExtension extends DataExtension {
 		"Watermark" => "Image"
 	);
 
-	function updateCMSFields(FieldList $fields) {
+	public function updateCMSFields(FieldList $fields) {
 
 		$transparency_options = array_combine(range(10, 100, 10), range(10, 100, 10));
 		array_walk($transparency_options, function (&$value, $key) {

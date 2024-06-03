@@ -1,6 +1,7 @@
 <?php
 
 use SilverStripe\Core\Extension;
+use SilverStripe\Core\Config\Config;
 
 class GDBackend_WatermarkExtension extends Extension {
   
