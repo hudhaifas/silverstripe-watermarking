@@ -1,5 +1,5 @@
 {
-  "name"        : "samthejarvis/silverstripe-watermarking",
+  "name"        : "hudhaifas-forks/silverstripe-watermarking",
   "description" : "Watermarking for images in SilverStripe",
   "type"        : "silverstripe-module",
   "keywords"    : [
@@ -16,7 +16,7 @@
     }
   ],
   "require"     : {
-    "silverstripe/framework" : "~3.1"
+    "silverstripe/framework": "^5"
   },
   "extra"       : {
     "installer-name" : "watermarking"
