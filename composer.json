@@ -1,7 +1,7 @@
 {
   "name"        : "hudhaifas-forks/silverstripe-watermarking",
   "description" : "Watermarking for images in SilverStripe",
-  "type"        : "silverstripe-module",
+  "type": "silverstripe-vendormodule",
   "keywords"    : [
     "silverstripe",
     "watermark",
