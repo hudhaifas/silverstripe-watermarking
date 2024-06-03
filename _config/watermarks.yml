@@ -1,6 +1,5 @@
 ---
 Name: watermarkable
-After: 'framework/*','cms/*'
 ---
 
 SiteConfig:
