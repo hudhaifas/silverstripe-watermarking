@@ -1,5 +1,7 @@
 <?php
 
+use SilverStripe\ORM\DataExtension;
+
 class SiteConfig_WatermarkExtension extends DataExtension {
 	static $db = array(
 		"WatermarkTransparency" => "Int",

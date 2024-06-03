@@ -1,5 +1,6 @@
 <?php
 
+use SilverStripe\ORM\DataExtension;
 
 class Image_WatermarkExtension extends DataExtension {
   
