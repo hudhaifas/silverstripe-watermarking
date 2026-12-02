@@ -2,15 +2,14 @@
 Name: watermarkable
 ---
 
-SiteConfig:
+SilverStripe\SiteConfig\SiteConfig:
   extensions:
-    - SiteConfig_WatermarkExtension
+    - HudhaifaS\Watermarking\Extension\SiteConfigExtension
 
-Image:
+SilverStripe\Assets\Image:
   extensions:
-    - Image_WatermarkExtension
+    - HudhaifaS\Watermarking\Extension\ImageExtension
 
-GDBackend:
+SilverStripe\Assets\Storage\DBFile:
   extensions:
-    - GDBackend_WatermarkExtension
-
+    - HudhaifaS\Watermarking\Extension\ImageExtension

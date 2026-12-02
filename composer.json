@@ -1,24 +1,35 @@
 {
-  "name"        : "hudhaifas-forks/silverstripe-watermarking",
-  "description" : "Watermarking for images in SilverStripe",
+  "name": "hudhaifas/silverstripe-watermarking",
+  "description": "Watermarking for images in SilverStripe",
   "type": "silverstripe-vendormodule",
-  "keywords"    : [
+  "keywords": [
     "silverstripe",
     "watermark",
     "watermarking",
     "images"
   ],
-  "license"     : "MIT",
-  "authors"     : [
+  "license": "MIT",
+  "authors": [
     {
-      "name"  : "Sam Jarvis",
-      "email" : "sam@samjarv.is"
+      "name": "Sam Jarvis",
+      "email": "sam@samjarv.is"
     }
   ],
-  "require"     : {
-    "silverstripe/framework": "^5"
+  "require": {
+    "php": "^8.3",
+    "silverstripe/framework": "^6",
+    "silverstripe/cms": "^6",
+    "silverstripe/asset-admin": "^3",
+    "silverstripe/siteconfig": "^6"
   },
-  "extra"       : {
-    "installer-name" : "watermarking"
-  }
+  "autoload": {
+    "psr-4": {
+      "HudhaifaS\\Watermarking\\": "src/"
+    }
+  },
+  "extra": {
+    "installer-name": "watermarking"
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
 }

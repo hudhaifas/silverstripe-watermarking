@@ -7,13 +7,13 @@ This module adds a watermarking method for images. Chainable and available on th
 ### Installation
 
 ```
-composer require samthejarvis/silverstripe-watermarking dev-master
+composer require hudhaifas/silverstripe-watermarking ^6.0
 ```
 
 Adds a Watermarking tab to /admin/settings. Here you can specify a watermark image as well as transparency and position defaults.
 
 ### Requirements
-- SilverStripe Framework 3.1
+- SilverStripe 6, PHP 8.3 (Intervention Image backend)
 
 
 ### Usage
