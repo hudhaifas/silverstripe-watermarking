@@ -7,7 +7,7 @@ This module adds a watermarking method for images. Chainable and available on th
 ### Installation
 
 ```
-composer require hudhaifas/silverstripe-watermarking ^6.0
+composer require hudhaifas-forks/silverstripe-watermarking ^6.0
 ```
 
 Adds a Watermarking tab to /admin/settings. Here you can specify a watermark image as well as transparency and position defaults.
